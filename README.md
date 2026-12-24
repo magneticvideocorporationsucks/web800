@@ -15,4 +15,5 @@ The EAS functionality on this generates completely valid Specific Area Message E
 
 # Update Log
 1.00 - Initial release<br>
-1.30 - Optimized text crawls, changed dialogs, added EAS macros and audio mixer
+1.30 - Optimized text crawls, changed dialogs, added EAS macros and audio mixer<br?
+1.37 - Fixed dialog text spacing, reworked EAS alerts for monitors, fixed text cutting when exiting alert
