@@ -19,5 +19,5 @@ The EAS functionality on this generates completely valid Specific Area Message E
 1.30 - Optimized text crawls, changed dialogs, added EAS macros and audio mixer<br>
 1.37 - Fixed dialog text spacing, reworked EAS alerts for monitors, fixed text cutting when exiting alert<br>
 1.40 - Fixed non-EAS crawls<br>
-1.41 - Fixed background colors on some EAS alerts that are red instead of green
+1.41 - Fixed background colors on some EAS alerts that are red instead of green<br>
 1.42 - Adjusted URL monitor to work like other monitors
